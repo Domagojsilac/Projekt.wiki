@@ -28,5 +28,5 @@ Za ovaj projekt odlučili smo koristiti vodopadnu metodu razvoja, koja se sastoj
 
 Ovaj model je značajan po tome što je temeljit, a toj temeljitosti doprinosi to što se za svaku fazu primjenjuje neki određeni skup koraka da bi se došlo do konačnog rezultata. Tek nakon što se završila jedna faza razvoja, moguće je prijeći u drugu. U pravilu, to ne predstavlja probleme, osim ako se npr. korisnik dosjetio nekih novih funkcionalnosti aplikacije ili neke promjene koja utječe na rad aplikacije.
 (Slika je preuzeta s: https://xbsoftware.com/blog/software-development-life-cycle-waterfall-model/)
-![Waterfall methodology](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwigjPOo7_7hAhXCjqQKHaWrBtIQjRx6BAgBEAU&url=https%3A%2F%2Fxbsoftware.com%2Fblog%2Fsoftware-development-life-cycle-waterfall-model%2F&psig=AOvVaw1NpDX8zoNIDg7tqD9PFvaf&ust=1556956025408776)
+![Waterfall methodology](https://xbsoftware.com/wp-content/uploads/2014/10/software-development-life-cycle.png)
 
