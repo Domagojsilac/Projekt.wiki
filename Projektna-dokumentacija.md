@@ -31,7 +31,23 @@ Ovaj model je značajan po tome što je temeljit, a toj temeljitosti doprinosi t
 (Slika je preuzeta s: https://xbsoftware.com/blog/software-development-life-cycle-waterfall-model/)
 ![Waterfall methodology](https://xbsoftware.com/wp-content/uploads/2014/10/software-development-life-cycle.png)
 
-## Terminski plan projekta
+
+## 1.4 Terminski plan projekta
+U nastavku je prikazan popis poslova projekta i gantogram. Projekt je krenuo s izradom 
+
+* Popis poslova: 
 
 
+* Gantogram:
 
+
+## 1.5 Budžet projekta
+Budžet projekta u ovom smislu prestavlja sve troškove ovog projekta. U budžet su uračunati svi troškovi temeljeni na satnici(određenoj prema zadacima). Na projektu rade 3 osobe a svaka osoba će imati satnicu 80 kn/h. Trošak računala je . Na temelju prijašnijh troškova može se odrediti ukupna cijena izrade apilikacije i ona iznosi kn (u cijenu nije uračunat PDV). Na slikama ispod se nalazi budžet projekta prema zadacima i prema resursima.
+
+* Prema zadacima: 
+
+
+* Prema resursima:
+
+
+## 1.6 Ponuda 
