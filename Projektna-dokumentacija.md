@@ -33,21 +33,23 @@ Ovaj model je značajan po tome što je temeljit, a toj temeljitosti doprinosi t
 
 
 ## 1.4 Terminski plan projekta
-U nastavku je prikazan popis poslova projekta i gantogram. Projekt je krenuo s izradom 
+U nastavku je prikazan popis poslova projekta i gantogram. Projekt je krenuo s izradom 29.4.2019. Na taj dan je započet dio s specifikacijom zahtjeva. Sljedeća faza, dizajn i modeliranje je započeta dan nakon, tj. 30.4.2019. Faza nakon te će započeti 6.5.2019, a ta faza zove se faza implementacije. Zadnja faza, tj. faza testiranja će započeti, po procjeni, 10.6.2019, te za fazu održavanja nemamo nikakvih procjena. Ispod su navedeni popisi poslova vezani za projekt te gantogram preko kojeg su jednostavno prikazani poslovi koji će naš tim obaviti.
 
 * Popis poslova: 
-
+![Popis poslova](https://raw.githubusercontent.com/Domagojsilac/Projekt/master/popis_poslova.png)
 
 * Gantogram:
-
+![Gantogram1](https://raw.githubusercontent.com/Domagojsilac/Projekt/master/GG1.png)
+![Gantogram2](https://raw.githubusercontent.com/Domagojsilac/Projekt/master/GG2.png)
 
 ## 1.5 Budžet projekta
 Budžet projekta u ovom smislu prestavlja sve troškove ovog projekta. U budžet su uračunati svi troškovi temeljeni na satnici(određenoj prema zadacima). Na projektu rade 3 osobe a svaka osoba će imati satnicu 80 kn/h (netto). Trošak svih "materijala" iznosi  30kn/h (sveukupno) što će ukupno iznositi (70 * 30) 2100 kn. Dnevno radimo 2h (vikend uključen samo ako treba nadoknaditi nešto) što totalno iznosi 35 radnih dana (ne uključujući vikend) tj. sveukupno, to je 210 radnih sati (ili 70 sati po programeru) što iznosi 16 800kn (netto). Na temelju prijašnijh troškova može se odrediti ukupna cijena izrade apilikacije i ona iznosi ((210 * 80 * 1.25) + 2100) 23 100 kn (s uračunatim PDV-om). Na slikama ispod se nalazi budžet projekta prema zadacima i prema resursima.
 
 * Prema zadacima: 
-
+![raspodjela troškova po zadacima](https://raw.githubusercontent.com/Domagojsilac/Projekt/master/Raspodjela_troskova-zadaci.png)
 
 * Prema resursima:
-
+![Raspodjela troškova po resursima](https://raw.githubusercontent.com/Domagojsilac/Projekt/master/raspodjela_troskova-resursi.png)
 
 ## 1.6 Ponuda 
+[Ovdje](https://github.com/Domagojsilac/Projekt/blob/master/Tim%20SimplyStore.docx?raw=true) možete pronaći našu ponudu.
