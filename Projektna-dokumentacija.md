@@ -42,7 +42,7 @@ U nastavku je prikazan popis poslova projekta i gantogram. Projekt je krenuo s i
 
 
 ## 1.5 Budžet projekta
-Budžet projekta u ovom smislu prestavlja sve troškove ovog projekta. U budžet su uračunati svi troškovi temeljeni na satnici(određenoj prema zadacima). Na projektu rade 3 osobe a svaka osoba će imati satnicu 80 kn/h. Trošak računala je . Na temelju prijašnijh troškova može se odrediti ukupna cijena izrade apilikacije i ona iznosi kn (u cijenu nije uračunat PDV). Na slikama ispod se nalazi budžet projekta prema zadacima i prema resursima.
+Budžet projekta u ovom smislu prestavlja sve troškove ovog projekta. U budžet su uračunati svi troškovi temeljeni na satnici(određenoj prema zadacima). Na projektu rade 3 osobe a svaka osoba će imati satnicu 80 kn/h (netto). Trošak svih "materijala" iznosi  30kn/h (sveukupno) što će ukupno iznositi (70 * 30) 2100 kn. Dnevno radimo 2h (vikend uključen samo ako treba nadoknaditi nešto) što totalno iznosi 35 radnih dana (ne uključujući vikend) tj. sveukupno, to je 210 radnih sati (ili 70 sati po programeru) što iznosi 16 800kn (netto). Na temelju prijašnijh troškova može se odrediti ukupna cijena izrade apilikacije i ona iznosi ((210 * 80 * 1.25) + 2100) 23 100 kn (s uračunatim PDV-om). Na slikama ispod se nalazi budžet projekta prema zadacima i prema resursima.
 
 * Prema zadacima: 
 
